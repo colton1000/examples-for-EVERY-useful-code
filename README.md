@@ -4,8 +4,8 @@ here is the layout if you need it.
 example-scripts/
 ├── .gitignore
 ├── README.md
-├── ruby/word_frequency.rb          word-frequency counter
-├── rust/collatz.rs                longest Collatz chain finder
+├── ruby/word_frequency.rb         word-frequency counter
+├── rust/collatz.rslongest Collatz chain finder
 ├── go/worker_pool.go              concurrent worker pool (goroutines/channels)
 ├── python/password_generator.py   secure password generator (secrets + argparse)
 ├── html/index.html                semantic recipe page (lists, table, form, SVG)
